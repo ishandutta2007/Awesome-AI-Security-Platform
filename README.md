@@ -65,54 +65,54 @@ The global AI security platform market is estimated at **$25B–$35B+** in 2026�
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Comprehensive open-source AI security testing platform combining automated LLM red teaming, RAG/agent vulnerability probing, and static model artifact auditing (ModelAudit) in CI/CD.
 
-- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Open-source multi-cloud security posture platform auditing IAM permissions, storage buckets, and cloud AI service configurations across AWS, Azure, GCP, and Kubernetes.
 
-- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers) & **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers) & **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Complementary open-source AI security stack pairing automated LLM vulnerability scanning and red teaming (garak) with programmable runtime policy enforcement (NeMo Guardrails).
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Industry-standard open-source PII and PHI detection and anonymization engine protecting sensitive data across LLM prompts, responses, and RAG ingestion pipelines.
 
-- **[Falco (CNCF)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco (CNCF)](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   Cloud-native eBPF runtime security platform detecting anomalous process execution, file access, and container escapes across AI training and inference infrastructure.
 
-- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
+- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
   Full-stack open-source AI security platform covering LLM jailbreak red teaming, MCP server auditing, and AI infrastructure/deployment vulnerability scanning.
 
-- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source AI testing and quality assurance platform scanning ML and LLM pipelines for prompt injection, hallucinations, bias, and sensitive data disclosure.
 
-- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Self-hosted open-source GRC and AI governance platform offering built-in compliance frameworks for the EU AI Act, NIST AI RMF, and ISO/IEC 42001 alongside risk registers.
 
-- **[Meta Purple Llama (LlamaFirewall, Llama Guard & CyberSecEval)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+- **[Meta Purple Llama (LlamaFirewall, Llama Guard & CyberSecEval)](https://github.com/meta-llama/PurpleLlama)** [![GitHub_Stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
   Full-lifecycle open-source AI trust and safety suite combining input/output safety classifiers, prompt-injection detectors, and offensive security evaluation benchmarks.
 
-- **[Protect AI LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers) & **[ModelScan](https://github.com/protectai/modelscan)** [![GitHub stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
+- **[Protect AI LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers) & **[ModelScan](https://github.com/protectai/modelscan)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
   Dual open-source MLSecOps suite uniting static model serialization scanning (ModelScan) with modular inline prompt-injection, PII, and secrets guardrails (LLM Guard).
 
-- **[OpenLit](https://github.com/openlit/openlit)** [![GitHub stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
+- **[OpenLit](https://github.com/openlit/openlit)** [![GitHub_Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
   OpenTelemetry-native AI engineering and security platform uniting real-time LLM/agent observability, runtime guardrails, prompt management, and continuous evaluation.
 
-- **[Sigstore Model Transparency](https://github.com/sigstore/model-transparency)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/model-transparency?style=social&color=white)](https://github.com/sigstore/model-transparency/stargazers)  
+- **[Sigstore Model Transparency](https://github.com/sigstore/model-transparency)** [![GitHub_Stars](https://img.shields.io/github/stars/sigstore/model-transparency?style=social&color=white)](https://github.com/sigstore/model-transparency/stargazers)  
   Open-source cryptographic signing and verification platform ensuring end-to-end provenance, integrity, and tamper detection for AI model artifacts.
 
-- **[Microsoft PyRIT](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
+- **[Microsoft PyRIT](https://github.com/Azure/PyRIT)** [![GitHub_Stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
   Python Risk Identification Tool enabling security teams to orchestrate automated multi-turn adversarial red-teaming campaigns and score generative AI vulnerabilities.
 
-- **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
+- **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub_Stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
   Open-source AI governance and risk assessment framework evaluating models and datasets for fairness, performance, privacy, and security while exporting compliance evidence.
 
 ### 🛠️ Additional Strong Open-Source Options
 
-- **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) for centralized open-source LLM gateway routing, RBAC key management, spend controls, and pluggable guardrail hooks.
-- **[OpenPolicyAgent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) for unified policy-as-code authorization across AI gateways, microservices, and agentic tool executions.
-- **[OWASP Top 10 for LLM & GenAI Security](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications)** [![GitHub stars](https://img.shields.io/github/stars/OWASP/www-project-top-10-for-large-language-model-applications?style=social&color=white)](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/stargazers) for community threat taxonomies, architectural checklists, and governance guides.
-- **[Trail of Bits Fickling](https://github.com/trailofbits/fickling)** [![GitHub stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers) for static bytecode decompilation and runtime safety hooks preventing malicious ML model deserialization.
+- **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) for centralized open-source LLM gateway routing, RBAC key management, spend controls, and pluggable guardrail hooks.
+- **[OpenPolicyAgent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) for unified policy-as-code authorization across AI gateways, microservices, and agentic tool executions.
+- **[OWASP Top 10 for LLM & GenAI Security](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications)** [![GitHub_Stars](https://img.shields.io/github/stars/OWASP/www-project-top-10-for-large-language-model-applications?style=social&color=white)](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/stargazers) for community threat taxonomies, architectural checklists, and governance guides.
+- **[Trail of Bits Fickling](https://github.com/trailofbits/fickling)** [![GitHub_Stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers) for static bytecode decompilation and runtime safety hooks preventing malicious ML model deserialization.
 
 
 
