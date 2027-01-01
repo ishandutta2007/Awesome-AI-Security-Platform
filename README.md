@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI security platform market is estimated at **$25B–$35B+** in 2026–2027 (including AI-SPM, MLSecOps, runtime guardrails, and AI GRC), growing rapidly at over 30% CAGR as enterprises deploy agentic and generative AI at scale. The market is currently **moderately fragmented**, with hyperscalers and major cybersecurity incumbents (Palo Alto Networks, Google/Wiz, Cisco, Tenable) aggressively consolidating specialized startups (Protect AI, Robust Intelligence, Apex Security) alongside independent category leaders like HiddenLayer, Lakera, and Credo AI.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
