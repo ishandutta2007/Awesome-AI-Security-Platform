@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks AI Security Platform (Prisma AIRS)](https://paloaltonetworks.com)**  
-
-  Unified enterprise AI security platform combining AI Security Posture Management (AI-SPM), model supply-chain scanning, automated AI red teaming, and real-time runtime defense across models and agents.
-
-
-
-- **[Protect AI](https://protectai.com)**  
-
-  End-to-end MLSecOps and AI security platform delivering AI Bill of Materials (AI-BOM), model serialization scanning, automated red teaming, and inline runtime threat protection.
-
-
-
-- **[Wiz (Wiz for AI)](https://wiz.io)**  
-
-  Cloud-native AI Security Posture Management (AI-SPM) platform providing full-stack visibility into AI pipelines, shadow AI discovery, toxic cloud-to-model attack paths, and data exposure remediation.
-
-
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-
-  Comprehensive adversarial AI security platform uniting static supply-chain model scanning, automated penetration testing, and Machine Learning Detection and Response (MLDR).
-
-
-
-- **[Lakera](https://lakera.ai)**  
-
-  Real-time AI security platform combining sub-millisecond runtime prompt/agent firewalls with continuous adversarial red teaming powered by global threat intelligence.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance platform integrating model-agnostic runtime guardrails, continuous automated red teaming, and centralized compliance audit trails.
-
-
-
-- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
-
-  End-to-end AI risk and security platform offering automated pre-deployment stress testing, algorithmic red teaming, and real-time AI firewall protection.
-
-
-
-- **[Credo AI](https://credo.ai)**  
-
-  Enterprise AI governance, risk, and compliance platform uniting centralized AI inventories, policy enforcement, technical risk assessments, and EU AI Act / NIST AI RMF compliance reporting.
-
-
-
-- **[Holistic AI](https://holisticai.com)**  
-
-  Unified AI governance and risk management suite offering automated fairness, robustness, and security audits alongside enterprise AI inventory and regulatory compliance workflows.
-
-
-
-- **[Apex Security](https://apexsecurity.ai)**  
-
-  Enterprise AI security platform providing shadow AI discovery, activity monitoring, inline data loss prevention, and automated threat detection across employee and internal AI applications.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palo Alto Networks AI Security Platform (Prisma AIRS)](https://paloaltonetworks.com)** | Unified enterprise AI security platform combining AI Security Posture Management (AI-SPM), model supply-chain scanning, automated AI red teaming, and real-time runtime defense across models and agents. | Token/API-call & NGFW credit-based (enterprise quote) | Guided Test Drive / PoC via sales engineering | ~$8B+ rev (PANW) |
+| **[Wiz (Wiz for AI)](https://wiz.io)** | Cloud-native AI Security Posture Management (AI-SPM) platform providing full-stack visibility into AI pipelines, shadow AI discovery, toxic cloud-to-model attack paths, and data exposure remediation. | ~$24,000/yr per 100 workloads (Essential) | Guided Proof of Value (POV) in staging/prod cloud | $29.5B acquisition (Google) / $1B+ ARR |
+| **[HiddenLayer](https://hiddenlayer.com)** | Comprehensive adversarial AI security platform uniting static supply-chain model scanning, automated penetration testing, and Machine Learning Detection and Response (MLDR). | Enterprise quote by model/workload count | Guided PoC & demo via sales | $500M–$1B est. valuation / ~$35M est. ARR |
+| **[Protect AI](https://protectai.com)** | End-to-end MLSecOps and AI security platform delivering AI Bill of Materials (AI-BOM), model serialization scanning, automated red teaming, and inline runtime threat protection. | Enterprise licensing via Prisma AIRS credits/tokens | Open-source tools (ModelScan, LLM Guard) & guided PoC | $500M–$700M acquisition (PANW) |
+| **[Robust Intelligence (Cisco)](https://robustintelligence.com)** | End-to-end AI risk and security platform offering automated pre-deployment stress testing, algorithmic red teaming, and real-time AI firewall protection. | Enterprise quote via Cisco AI Defense | Guided PoC via Cisco sales | $400M acquisition (Cisco) |
+| **[Lakera](https://lakera.ai)** | Real-time AI security platform combining sub-millisecond runtime prompt/agent firewalls with continuous adversarial red teaming powered by global threat intelligence. | $0/mo (Community); Enterprise custom quote | Up to 10,000 API requests/mo, 8,000 tokens/prompt | $100M–$250M est. valuation / ~$5M–$7M ARR |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform integrating model-agnostic runtime guardrails, continuous automated red teaming, and centralized compliance audit trails. | Enterprise quote by LLM volume & deployment | Personalized demo & PoC via sales | $100M–$250M est. valuation / ~$4M–$18M est. ARR |
+| **[Credo AI](https://credo.ai)** | Enterprise AI governance, risk, and compliance platform uniting centralized AI inventories, policy enforcement, technical risk assessments, and EU AI Act / NIST AI RMF compliance reporting. | Annual enterprise contract by AI use-case count | Time-bound custom pilot via sales | ~$101M valuation / ~$4M–$8M est. ARR |
+| **[Apex Security](https://apexsecurity.ai)** | Enterprise AI security platform providing shadow AI discovery, activity monitoring, inline data loss prevention, and automated threat detection across employee and internal AI applications. | Enterprise quote via Tenable One AI Exposure | Targeted enterprise pilot via sales | $47.8M acquisition (Tenable) |
+| **[Holistic AI](https://holisticai.com)** | Unified AI governance and risk management suite offering automated fairness, robustness, and security audits alongside enterprise AI inventory and regulatory compliance workflows. | Enterprise quote by asset & compliance scope | Custom product demo via sales | ~$8M–$13M est. ARR |
 
 
 
