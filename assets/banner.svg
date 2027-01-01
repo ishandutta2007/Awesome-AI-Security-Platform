@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="50%" stop-color="#4facfe"/>
+      <stop offset="100%" stop-color="#a18cd1"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a18cd1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#a18cd1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs -->
+  <circle cx="220" cy="140" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;110;140" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="160" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Security Shield & Network Nodes (Right Side Background) -->
+  <g transform="translate(950, 150)" opacity="0.85">
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#4facfe" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.35">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#a18cd1" stroke-width="1.5" stroke-dasharray="4 8" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -42 L34 -26 L34 6 C34 28 18 44 0 52 C-18 44 -34 28 -34 6 L-34 -26 Z" fill="#0f1b38" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <path d="M-12 4 L-3 13 L15 -7" fill="none" stroke="#00f2fe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Floating Feature Pills (Background Layer) -->
+  <g opacity="0.75">
+    <rect x="64" y="216" width="118" height="28" rx="14" fill="#162244" stroke="#4facfe" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="123" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#8be9fd" text-anchor="middle">AI-SPM</text>
+
+    <rect x="194" y="216" width="142" height="28" rx="14" fill="#162244" stroke="#a18cd1" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="265" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#d6b4fc" text-anchor="middle">LLM Red Teaming</text>
+
+    <rect x="348" y="216" width="150" height="28" rx="14" fill="#162244" stroke="#00f2fe" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="423" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#7df9ff" text-anchor="middle">Runtime Guardrails</text>
+
+    <rect x="510" y="216" width="128" height="28" rx="14" fill="#162244" stroke="#4facfe" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="574" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#8be9fd" text-anchor="middle">Model Supply Chain</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g>
+    <text x="64" y="106" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome AI Security Platform
+    </text>
+    <rect x="64" y="122" width="140" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="64" y="158" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for End-to-End AI Defense
+    </text>
+    <text x="64" y="184" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">
+      AI Posture Management · Supply-Chain Scanning · Automated Red Teaming · Agentic Firewalls
+    </text>
+  </g>
+</svg>
