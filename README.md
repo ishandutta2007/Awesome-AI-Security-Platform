@@ -1,13 +1,17 @@
-# Awesome-AI-Security-Platform
+![Awesome AI Security Platform Banner](assets/banner.svg)
 
-## Top AI Security Platform Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome AI Security Platform
 
+## 🚀 Top AI Security Platform Ecosystem: AI-SPM, MLSecOps, LLM Red Teaming & Runtime Guardrails
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on End-to-End AI Security Platforms, AI Posture Management (AI-SPM), Supply-Chain Scanning, Red Teaming & Runtime Defense*  
-
+**Curated List of Enterprise AI Security SaaS Products & Open-Source GitHub Projects**  
+*Focused on End-to-End AI Security Platforms, AI Security Posture Management (AI-SPM), Model Supply-Chain Scanning, Automated LLM Red Teaming & Agentic Runtime Defense*  
 **Last updated: January 2027**
 
 
@@ -28,23 +32,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI security platform market is estimated at **$25B–$35B+** in 2026–2027 (including AI-SPM, MLSecOps, runtime guardrails, and AI GRC), growing rapidly at over 30% CAGR as enterprises deploy agentic and generative AI at scale. The market is currently **moderately fragmented**, with hyperscalers and major cybersecurity incumbents (Palo Alto Networks, Google/Wiz, Cisco, Tenable) aggressively consolidating specialized startups (Protect AI, Robust Intelligence, Apex Security) alongside independent category leaders like HiddenLayer, Lakera, and Credo AI.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +63,7 @@ The global AI security platform market is estimated at **$25B–$35B+** in 2026�
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Comprehensive open-source AI security testing platform combining automated LLM red teaming, RAG/agent vulnerability probing, and static model artifact auditing (ModelAudit) in CI/CD.
@@ -105,7 +107,7 @@ The global AI security platform market is estimated at **$25B–$35B+** in 2026�
 - **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
   Open-source AI governance and risk assessment framework evaluating models and datasets for fairness, performance, privacy, and security while exporting compliance evidence.
 
-### Additional Strong Open-Source Options
+### 🛠️ Additional Strong Open-Source Options
 
 - **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) for centralized open-source LLM gateway routing, RBAC key management, spend controls, and pluggable guardrail hooks.
 - **[OpenPolicyAgent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) for unified policy-as-code authorization across AI gateways, microservices, and agentic tool executions.
@@ -118,7 +120,7 @@ The global AI security platform market is estimated at **$25B–$35B+** in 2026�
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -136,11 +138,19 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Security-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Security-Platform&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Security Platform**! If you found this curated list helpful for your AI security, MLSecOps, or AI governance work, please **star, fork, and share** this repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 - Building a comprehensive AI security platform requires defense-in-depth across supply chain, cloud posture, runtime inference, data privacy, and organizational governance; no single tool eliminates all AI risk.
 
